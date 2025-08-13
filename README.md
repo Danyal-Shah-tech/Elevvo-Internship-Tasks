@@ -28,4 +28,4 @@ This repository showcases the completed tasks for the Elevvo Data Analytics Inte
 - Ensure required libraries are installed: `pip install pandas seaborn matplotlib statsmodels`.
 
 ## Acknowledgments
-Grateful to the Elevo team for this valuable internship experience. For further details, reach out at elevvopaths@gmail.com.
+Grateful to the Elevvo team for this valuable internship experience. For further details, reach out at elevvopaths@gmail.com.
